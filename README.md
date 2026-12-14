@@ -1,4 +1,4 @@
-# Hey, I'm Flying! 👋
+# Hey, I'm Flying!
 
 Student | Aspiring Web Developer
 
