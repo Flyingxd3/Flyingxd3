@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hey, I'm Flying! 👋
 
-<!--
-**Flyingxd3/Flyingxd3** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Student | Aspiring Web Developer
 
-Here are some ideas to get you started:
+-  Currently learning **JavaScript**
+-  Know the basics of **Python**
+-  Learning **HTML & CSS**
+-  Working on making **Projects**
+-  Gamer (Valorant & Minecraft)
+-  Working towards becoming a Web Developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Tech Stack
+
+- Python
+- HTML
+- CSS
+- JavaScript
+- Git & GitHub
+
+### Goals
+
+- Improve my programming skills
+- Build more projects
+- Learn full-stack web development
+- Keep learning and creating!
+
+---
+
+*Learning something new every day.*
