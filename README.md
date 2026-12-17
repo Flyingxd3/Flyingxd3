@@ -4,7 +4,7 @@ Student | Aspiring Web Developer
 
 -  Currently learning **JavaScript**
 -  Know the basics of **Python**
--  Learning **HTML & CSS**
+-  Learned **HTML & CSS**
 -  Working on making **Projects**
 -  Gamer (Valorant & Minecraft)
 -  Working towards becoming a Web Developer
